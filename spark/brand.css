@@ -98,6 +98,16 @@ html.dark #mobile-nav .spk-heads a { color: #A3ACC6; }
 #sidebar-content .spk-heads a[aria-current], #mobile-nav .spk-heads a[aria-current] { color: #2F54EB; border-left-color: #2F54EB; }
 html.dark #sidebar-content .spk-heads a[aria-current], html.dark #mobile-nav .spk-heads a[aria-current] { color: #A3BEFF; border-left-color: #597EF7; }
 
+/* What's new is one page, so its group title opens it (docs.json "root"). Mintlify draws that as a sub-item; this makes it
+   look like the other group titles and hides the arrow, since its only children are the hidden Updates pages. */
+:is(#sidebar-content, #mobile-nav) ul.sidebar-group:has(> li[id="/spark/changelog/changelog"]) { margin-top: 6px !important; }
+:is(#sidebar-content, #mobile-nav) li[id="/spark/changelog/changelog"] > button { gap: 10px; padding: 6px 12px 6px 16px; border-radius: 10px; font-size: 0.9375rem; font-weight: 700; color: #0A1230; }
+html.dark :is(#sidebar-content, #mobile-nav) li[id="/spark/changelog/changelog"] > button { color: #E8EDFB; }
+:is(#sidebar-content, #mobile-nav) li[id="/spark/changelog/changelog"] > button svg { background-color: #2F54EB; }
+html.dark :is(#sidebar-content, #mobile-nav) li[id="/spark/changelog/changelog"] > button svg { background-color: #597EF7; }
+:is(#sidebar-content, #mobile-nav) li[id="/spark/changelog/changelog"] > button > div:last-child { display: none; }
+:is(#sidebar-content, #mobile-nav) li[id="/spark/changelog/changelog"] > :not(button) { display: none; }
+
 /* Releases: a type tag and a small guide label before each update link. */
 .rel-type { font-size: 0.8125rem; font-weight: 600; opacity: 0.8; }
 #content-area a.rel-label { display: inline-block; margin: 0 0.15rem; padding: 0 0.45rem; border: 1px solid rgb(47 84 235 / 0.35); border-bottom: 1px solid rgb(47 84 235 / 0.35); border-radius: 6px; font-size: 0.75rem; line-height: 1.5; text-decoration: none; }
