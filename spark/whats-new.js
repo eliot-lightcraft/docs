@@ -1,4 +1,4 @@
-// What's new: "Show fewer" at the end of a long list closes it and scrolls back to its "Show all" button (LCPA-43, Agreement 16).
+// What's new: "Show fewer" at the end of a long list closes it and scrolls back to its "Show all" button.
 // Mintlify runs this on every page, so it acts only on a click on a .wn-less link. Without it, the link still jumps to the list heading.
 (function () {
   document.addEventListener('click', function (e) {

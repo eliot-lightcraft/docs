@@ -1,0 +1,122 @@
+{
+  "general": {
+    "name": "General",
+    "icon": "globe",
+    "section": null,
+    "path": null
+  },
+  "install-and-sign-in": {
+    "name": "Install and sign in",
+    "icon": "rocket",
+    "section": "Get started",
+    "path": "/spark/get-started/install-and-sign-in"
+  },
+  "members-and-seats": {
+    "name": "Members and seats",
+    "icon": "users",
+    "section": "Set up your team",
+    "path": "/spark/organizations-productions/members-and-seats"
+  },
+  "scripts-and-script-scenes": {
+    "name": "Scripts and script scenes",
+    "icon": "file-text",
+    "section": "Write the script",
+    "path": "/spark/scripts/scripts-and-script-scenes"
+  },
+  "script-editor": {
+    "name": "Script editor",
+    "icon": "file-text",
+    "section": "Write the script",
+    "path": "/spark/scripts/script-editor"
+  },
+  "drafts-and-versions": {
+    "name": "Drafts and versions",
+    "icon": "file-text",
+    "section": "Write the script",
+    "path": "/spark/scripts/versioning"
+  },
+  "3d-scenes": {
+    "name": "3D scenes",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/3d-scenes"
+  },
+  "scene-editor": {
+    "name": "Scene editor",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/scene-editor"
+  },
+  "move-around-a-scene": {
+    "name": "Move around a scene",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/move-around-a-scene"
+  },
+  "asset-library": {
+    "name": "Asset Library",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/asset-library"
+  },
+  "locations": {
+    "name": "Locations",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/locations"
+  },
+  "objects": {
+    "name": "Objects",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/objects"
+  },
+  "parts-of-an-object": {
+    "name": "Parts of an object",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/parts-of-an-object"
+  },
+  "camera-setups": {
+    "name": "Camera setups",
+    "icon": "layers",
+    "section": "Plan setups and cameras",
+    "path": "/spark/setups-cameras/setups"
+  },
+  "cameras": {
+    "name": "Cameras",
+    "icon": "layers",
+    "section": "Plan setups and cameras",
+    "path": "/spark/setups-cameras/cameras"
+  },
+  "timeline-and-animation": {
+    "name": "Timeline and animation",
+    "icon": "layers",
+    "section": "Plan setups and cameras",
+    "path": "/spark/setups-cameras/timeline-and-animation"
+  },
+  "browse-and-play-takes": {
+    "name": "Browse and play takes",
+    "icon": "images",
+    "section": "Review takes (Gallery)",
+    "path": "/spark/gallery/gallery"
+  },
+  "render-and-download-takes": {
+    "name": "Render and download takes",
+    "icon": "images",
+    "section": "Review takes (Gallery)",
+    "path": "/spark/gallery/render-and-download"
+  },
+  "share-takes-in-lists": {
+    "name": "Share takes in lists",
+    "icon": "images",
+    "section": "Review takes (Gallery)",
+    "path": "/spark/gallery/lists-and-sharing"
+  },
+  "build-an-edit": {
+    "name": "Build an edit",
+    "icon": "clapperboard",
+    "section": "Edit takes (Editor)",
+    "path": "/spark/editing/editor"
+  }
+}
