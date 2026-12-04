@@ -1,0 +1,146 @@
+{
+  "version": "Spark 1.0",
+  "dates": "Sep 30, 2026",
+  "feature": {
+    "type": "new",
+    "day": "2026-09-30",
+    "title": "Use a modelled USD set as your location",
+    "text": "Your location no longer has to be a splat. Upload a USD set and it loads at the scale and orientation its file declares.",
+    "img": "/images/spark/whats-new/usd-set-as-location.jpg",
+    "alt": "The Med Mansion pool terrace, a modelled USD set, in the 3D Scene tab. The Outliner lists it under Locations.",
+    "path": "/spark/changelog/updates/2026-09-30/usd-set-as-location",
+    "areas": [
+      "locations"
+    ]
+  },
+  "cards": [],
+  "changes": [
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "Cut straight from your Gallery lists",
+      "path": "/spark/changelog/updates/2026-09-30/gallery-lists-in-the-editor",
+      "areas": [
+        "build-an-edit"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "Choose production access when you invite people",
+      "path": "/spark/changelog/updates/2026-09-30/production-access-on-invite",
+      "areas": [
+        "members-and-seats"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "Regenerate a take's BG",
+      "path": "/spark/changelog/updates/2026-09-30/regenerate-bg",
+      "areas": [
+        "render-and-download-takes"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "Download Gallery takes as one zip",
+      "path": "/spark/changelog/updates/2026-09-30/gallery-zip-download",
+      "areas": [
+        "render-and-download-takes"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "Download from a shared list",
+      "path": "/spark/changelog/updates/2026-09-30/shared-list-download",
+      "areas": [
+        "share-takes-in-lists"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "Hide objects per setup",
+      "path": "/spark/changelog/updates/2026-09-30/hide-objects-per-setup",
+      "areas": [
+        "camera-setups"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "See keyboard shortcuts in tooltips",
+      "path": "/spark/changelog/updates/2026-09-30/shortcuts-in-tooltips",
+      "areas": [
+        "general"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-09-30",
+      "title": "See setups, cameras and takes on scene cards",
+      "path": "/spark/changelog/updates/2026-09-30/scene-card-counts",
+      "areas": [
+        "scripts-and-script-scenes",
+        "3d-scenes"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-09-30",
+      "title": "Shots are now cameras and CG Takes",
+      "path": "/spark/changelog/updates/2026-09-30/shots-are-cameras-and-cg-takes",
+      "areas": [
+        "general"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-09-30",
+      "title": "The base setup is now labeled Base Setup",
+      "path": "/spark/changelog/updates/2026-09-30/base-setup-label",
+      "areas": [
+        "camera-setups"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-09-30",
+      "title": "The help button is now a question mark",
+      "path": "/spark/changelog/updates/2026-09-30/help-button",
+      "areas": [
+        "general"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-09-30",
+      "title": "The web app now points you to the Spark iOS app",
+      "path": "/spark/changelog/updates/2026-09-30/spark-ios-app-pointer",
+      "areas": [
+        "install-and-sign-in"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-09-30",
+      "title": "The Watch tutorial button is gone",
+      "path": "/spark/changelog/updates/2026-09-30/watch-tutorial-button-removed",
+      "areas": [
+        "general"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-09-30",
+      "title": "The Outliner no longer takes keyboard input after you click a row",
+      "path": "/spark/changelog/updates/2026-09-30/outliner-keyboard-input",
+      "areas": [
+        "scene-editor"
+      ]
+    }
+  ]
+}

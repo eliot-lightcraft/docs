@@ -1,0 +1,358 @@
+{
+  "version": "Spark 1.2",
+  "dates": "Nov 3 – 13, 2026",
+  "feature": {
+    "type": "new",
+    "day": "2026-11-03",
+    "title": "Render quality settings for splats",
+    "text": "A new Rendering panel sets how splats are drawn. Choose Low, Medium or High. Move a slider to make your own Custom settings.",
+    "img": "/images/spark/whats-new/render-quality-settings.jpg",
+    "alt": "The Rendering panel open over a splat scene of a botanical garden, with Medium chosen.",
+    "path": "/spark/changelog/updates/2026-11-03/render-quality-settings",
+    "areas": [
+      "locations"
+    ]
+  },
+  "cards": [
+    {
+      "type": "new",
+      "day": "2026-11-03",
+      "title": "Replace a clip on the timeline",
+      "text": "Drag a take onto a clip to swap it. The new clip starts where the old one did.",
+      "img": "/images/spark/whats-new/replace-a-clip.jpg",
+      "alt": "A take dragged over a clip on the Editor timeline, with the amber Replace tag.",
+      "path": "/spark/changelog/updates/2026-11-03/replace-a-clip",
+      "areas": [
+        "build-an-edit"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-11-03",
+      "title": "Open a take in its 3D scene",
+      "text": "In the Editor, a take's menu opens the 3D scene it was shot in, with its camera selected.",
+      "img": "/images/spark/whats-new/open-a-take-in-its-3d-scene.jpg",
+      "alt": "A take's menu in the Editor with Open in 3D scene at the top.",
+      "path": "/spark/changelog/updates/2026-11-03/open-a-take-in-its-3d-scene",
+      "areas": [
+        "build-an-edit"
+      ],
+      "row": "Open a take in its 3D scene from the Editor"
+    },
+    {
+      "type": "new",
+      "day": "2026-11-03",
+      "title": "Revision colours for published scripts",
+      "text": "Give each publish a revision colour and a name. Version cards show the colour, and the script page can too.",
+      "img": "/images/spark/whats-new/revision-colors.jpg",
+      "alt": "The Publish your edits window with the row of revision colors.",
+      "path": "/spark/changelog/updates/2026-11-03/script-revision-colours",
+      "areas": [
+        "drafts-and-versions"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "type": "new",
+      "day": "2026-11-03",
+      "title": "Start a 3D scene from the scene library",
+      "path": "/spark/changelog/updates/2026-11-03/scene-library",
+      "areas": [
+        "scripts-and-script-scenes",
+        "3d-scenes"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-11-03",
+      "title": "Press F to jump to the selection",
+      "path": "/spark/changelog/updates/2026-11-03/jump-to-the-selection",
+      "areas": [
+        "scene-editor",
+        "move-around-a-scene"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Send a new confirmation link when you sign up",
+      "path": "/spark/changelog/updates/2026-11-03/sign-up-send-a-new-link",
+      "areas": [
+        "install-and-sign-in"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Spark asks Safari users on a Mac to switch to Chrome",
+      "path": "/spark/changelog/updates/2026-11-03/safari-asks-for-chrome",
+      "areas": [
+        "install-and-sign-in"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Scripts save as you type",
+      "path": "/spark/changelog/updates/2026-11-03/script-autosave",
+      "areas": [
+        "script-editor"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Compare any two versions of a script",
+      "path": "/spark/changelog/updates/2026-11-03/compare-any-two-script-versions",
+      "areas": [
+        "drafts-and-versions"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Help for a script with no scene headings",
+      "path": "/spark/changelog/updates/2026-11-03/scripts-with-no-scene-headings",
+      "areas": [
+        "scripts-and-script-scenes",
+        "drafts-and-versions"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "3D scenes show as rows when the script is collapsed",
+      "path": "/spark/changelog/updates/2026-11-03/scene-rows-when-the-script-is-collapsed",
+      "areas": [
+        "scripts-and-script-scenes"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Splat Quality is now in the Rendering panel",
+      "path": "/spark/changelog/updates/2026-11-03/splat-quality-is-in-the-rendering-panel",
+      "areas": [
+        "locations"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "The 3D canvas gear opens a menu",
+      "path": "/spark/changelog/updates/2026-11-03/canvas-gear-opens-a-menu",
+      "areas": [
+        "scene-editor",
+        "move-around-a-scene"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Click a view to move it with the keys",
+      "path": "/spark/changelog/updates/2026-11-03/click-a-view-to-move-it",
+      "areas": [
+        "scene-editor"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Alt-drag no longer orbits the 3D view",
+      "path": "/spark/changelog/updates/2026-11-03/alt-drag-no-longer-orbits",
+      "areas": [
+        "move-around-a-scene"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Cull Y cuts objects and splats in the top-down view",
+      "path": "/spark/changelog/updates/2026-11-03/top-down-cull-y",
+      "areas": [
+        "move-around-a-scene"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Locations no longer take a collision mesh",
+      "path": "/spark/changelog/updates/2026-11-03/collision-mesh-removed",
+      "areas": [
+        "locations"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Undo setup changes in the 3D scene",
+      "path": "/spark/changelog/updates/2026-11-03/undo-setup-changes",
+      "areas": [
+        "camera-setups"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "The Gallery opens as a list grouped by camera",
+      "path": "/spark/changelog/updates/2026-11-03/gallery-opens-as-a-list-by-camera",
+      "areas": [
+        "browse-and-play-takes"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "The Gallery player shows a take's layers and details",
+      "path": "/spark/changelog/updates/2026-11-03/gallery-player-layers-and-details",
+      "areas": [
+        "browse-and-play-takes"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-11-03",
+      "title": "Render progress shows on each Gallery item",
+      "path": "/spark/changelog/updates/2026-11-03/gallery-render-progress-on-items",
+      "areas": [
+        "render-and-download-takes"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-13",
+      "title": "The Documentation Assistant can now answer questions",
+      "path": null,
+      "areas": [
+        "general"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-10",
+      "title": "Smoother playback in scenes with large USD assets",
+      "path": null,
+      "areas": [
+        "objects"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-10",
+      "title": "Faster loading for large USD assets",
+      "path": null,
+      "areas": [
+        "objects"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-06",
+      "title": "Antialiasing is off by default",
+      "path": null,
+      "areas": [
+        "locations"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-06",
+      "title": "Render quality presets are back",
+      "path": null,
+      "areas": [
+        "locations"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-06",
+      "title": "The 3D scene no longer keeps the CPU busy while the camera preview is showing",
+      "path": null,
+      "areas": [
+        "scene-editor"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "Scripts with Windows line endings save",
+      "path": "/spark/changelog/updates/2026-11-03/script-windows-line-endings-save",
+      "areas": [
+        "script-editor"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "Use default script opens in Edit",
+      "path": "/spark/changelog/updates/2026-11-03/use-default-script-opens-in-edit",
+      "areas": [
+        "scripts-and-script-scenes"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "Script elements go in as their own paragraph",
+      "path": "/spark/changelog/updates/2026-11-03/script-elements-on-their-own-lines",
+      "areas": [
+        "script-editor"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "The upload preview matches the scene for files with a rotated root",
+      "path": "/spark/changelog/updates/2026-11-03/usd-upload-preview-matches-the-scene",
+      "areas": [
+        "asset-library"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "Refresh preview uses the latest scene",
+      "path": "/spark/changelog/updates/2026-11-03/refresh-preview-uses-the-latest-scene",
+      "areas": [
+        "browse-and-play-takes"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "The Scene navigation drawer opens above the camera preview",
+      "path": "/spark/changelog/updates/2026-11-03/scene-navigation-above-the-camera-preview",
+      "areas": [
+        "3d-scenes"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "Each camera gets its own coverage line",
+      "path": "/spark/changelog/updates/2026-11-03/overlapping-coverage-lines",
+      "areas": [
+        "cameras"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "Find a part stays open after a Shift-click",
+      "path": "/spark/changelog/updates/2026-11-03/find-a-part-stays-open",
+      "areas": [
+        "parts-of-an-object"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-03",
+      "title": "Right wording when several parts are selected",
+      "path": "/spark/changelog/updates/2026-11-03/wording-for-several-parts",
+      "areas": [
+        "parts-of-an-object"
+      ]
+    }
+  ]
+}

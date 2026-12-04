@@ -235,12 +235,12 @@
           },
           {
             "group": "What's new",
-            "hidden": true,
+            "icon": "sparkles",
+            "root": "spark/changelog/changelog",
             "pages": [
-              "spark/changelog/changelog",
-              "spark/changelog/all-updates",
               {
                 "group": "Updates",
+                "hidden": true,
                 "pages": [
                   {
                     "group": "2026-11-03",
@@ -450,7 +450,7 @@
     },
     {
       "source": "/u",
-      "destination": "/spark/changelog/all-updates"
+      "destination": "/spark/changelog/changelog"
     },
     {
       "source": "/spark/get-started/core-concepts",
