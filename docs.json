@@ -33,206 +33,8 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Jetset",
-        "groups": [
-          {
-            "group": "FAQ",
-            "pages": [
-              "faq/faq"
-            ]
-          },
-          {
-            "group": "Equipment",
-            "pages": [
-              "equipment/stage-checklist",
-              "equipment/rigging-checklist",
-              "equipment/camera-checklist",
-              "equipment/iphone-hardware"
-            ]
-          },
-          {
-            "group": "Setup",
-            "pages": [
-              "setup/windows-network",
-              "setup/configuring-travel-router",
-              "setup/configuring-icloud",
-              "setup/create-project",
-              "setup/zoom-connection",
-              "setup/digital-slate"
-            ]
-          },
-          {
-            "group": "Blender",
-            "pages": [
-              "create-usd/blender/creating-with-megascans",
-              "create-usd/blender/scene-locators",
-              "create-usd/blender/object-locators",
-              "create-usd/blender/holdout-mattes",
-              "create-usd/blender/blender-export-usdz",
-              "create-usd/blender/recommended-video-formats"
-            ]
-          },
-          {
-            "group": "Unreal",
-            "pages": [
-              "create-usd/unreal/object-locators",
-              "create-usd/unreal/installing-lonet",
-              "create-usd/unreal/applying-ai-mattes-unreal"
-            ]
-          },
-          {
-            "group": "Editorial",
-            "pages": [
-              "editorial/avid/avid-export-otio"
-            ]
-          },
-          {
-            "group": "Autoshot",
-            "pages": [
-              "autoshot/autoshot-overview",
-              "autoshot/folder-setup-panel",
-              "autoshot/sync-panel",
-              "autoshot/take-selection-panel",
-              "autoshot/directory-structure",
-              "autoshot/paste-file-path-mac"
-            ]
-          },
-          {
-            "group": "Jetset Cine",
-            "pages": [
-              "jetset-cine/production-checklist",
-              "jetset-cine/focal-length-override",
-              "jetset-cine/reference-cine-tracking",
-              "jetset-cine/embedding-audio-timecode"
-            ]
-          },
-          {
-            "group": "Tracking and Compositing",
-            "pages": [
-              "compositing/tracking-markers",
-              "compositing/after-effects",
-              "compositing/nuke",
-              "compositing/multi-peel-syntheyes",
-              "compositing/syntheyes-unreal"
-            ]
-          },
-          {
-            "group": "Debugging",
-            "pages": [
-              "debugging/jetset-crash-tracing",
-              "debugging/exporting-takes-debugging",
-              "debugging/usd-usdz",
-              "debugging/unreal-console-log",
-              "debugging/blender-errors",
-              "debugging/autoshot-crashes"
-            ]
-          }
-        ]
-      },
-      {
         "tab": "Spark",
         "groups": [
-          {
-            "group": "Get started",
-            "icon": "rocket",
-            "pages": [
-              "spark/get-started/how-spark-works",
-              "spark/get-started/install-and-sign-in",
-              "spark/get-started/quickstart",
-              "spark/get-started/connect-your-ai"
-            ]
-          },
-          {
-            "group": "Set up your team",
-            "icon": "users",
-            "pages": [
-              "spark/organizations-productions/overview",
-              "spark/organizations-productions/organizations",
-              "spark/organizations-productions/members-and-seats",
-              "spark/organizations-productions/productions"
-            ]
-          },
-          {
-            "group": "Write the script",
-            "icon": "file-text",
-            "pages": [
-              "spark/scripts/overview",
-              "spark/scripts/scripts-and-script-scenes",
-              "spark/scripts/script-editor",
-              "spark/scripts/page-format",
-              "spark/scripts/versioning"
-            ]
-          },
-          {
-            "group": "Build 3D scenes",
-            "icon": "box",
-            "pages": [
-              "spark/scene-editor/overview",
-              "spark/scene-editor/3d-scenes",
-              "spark/scene-editor/scene-editor",
-              "spark/scene-editor/move-around-a-scene",
-              "spark/scene-editor/asset-library",
-              "spark/scene-editor/locations",
-              "spark/scene-editor/objects",
-              "spark/scene-editor/parts-of-an-object",
-              "spark/scene-editor/audio-locators-and-rulers",
-              "spark/scene-editor/lights-and-environment",
-              "spark/scene-editor/importing-unreal-scenes"
-            ]
-          },
-          {
-            "group": "Plan setups and cameras",
-            "icon": "layers",
-            "pages": [
-              "spark/setups-cameras/overview",
-              "spark/setups-cameras/setups",
-              "spark/setups-cameras/cameras",
-              "spark/setups-cameras/timeline-and-animation"
-            ]
-          },
-          {
-            "group": "Shoot takes (Spark iOS)",
-            "icon": "smartphone",
-            "pages": [
-              "spark/spark-ios/overview",
-              "spark/spark-ios/spark-ios-app",
-              "spark/spark-ios/setups-and-cameras-on-iphone",
-              "spark/spark-ios/live-camera-sharing",
-              "spark/spark-ios/composite-and-record",
-              "spark/export-jetset/shoot-with-jetset",
-              "spark/gallery/spark-desktop"
-            ]
-          },
-          {
-            "group": "Review takes (Gallery)",
-            "icon": "images",
-            "pages": [
-              "spark/gallery/overview",
-              "spark/gallery/gallery",
-              "spark/gallery/render-and-download",
-              "spark/gallery/lists-and-sharing"
-            ]
-          },
-          {
-            "group": "Edit takes (Editor)",
-            "icon": "clapperboard",
-            "pages": [
-              "spark/editing/overview",
-              "spark/editing/editor",
-              "spark/editing/audio-and-export"
-            ]
-          },
-          {
-            "group": "Reference",
-            "icon": "book-open",
-            "pages": [
-              "spark/reference/glossary",
-              "spark/reference/faq",
-              "spark/reference/specs-and-limits",
-              "spark/reference/keyboard-shortcuts",
-              "spark/troubleshooting/troubleshooting"
-            ]
-          },
           {
             "group": "What's new",
             "icon": "sparkles",
@@ -340,6 +142,204 @@
                   }
                 ]
               }
+            ]
+          },
+          {
+            "group": "Get started",
+            "icon": "rocket",
+            "pages": [
+              "spark/get-started/how-spark-works",
+              "spark/get-started/install-and-sign-in",
+              "spark/get-started/quickstart",
+              "spark/get-started/connect-your-ai"
+            ]
+          },
+          {
+            "group": "Set up your team",
+            "icon": "users",
+            "pages": [
+              "spark/organizations-productions/overview",
+              "spark/organizations-productions/organizations",
+              "spark/organizations-productions/members-and-seats",
+              "spark/organizations-productions/productions"
+            ]
+          },
+          {
+            "group": "Write the script",
+            "icon": "file-text",
+            "pages": [
+              "spark/scripts/overview",
+              "spark/scripts/scripts-and-script-scenes",
+              "spark/scripts/script-editor",
+              "spark/scripts/page-format",
+              "spark/scripts/versioning"
+            ]
+          },
+          {
+            "group": "Build 3D scenes",
+            "icon": "box",
+            "pages": [
+              "spark/scene-editor/overview",
+              "spark/scene-editor/3d-scenes",
+              "spark/scene-editor/scene-editor",
+              "spark/scene-editor/move-around-a-scene",
+              "spark/scene-editor/asset-library",
+              "spark/scene-editor/locations",
+              "spark/scene-editor/objects",
+              "spark/scene-editor/parts-of-an-object",
+              "spark/scene-editor/audio-locators-and-rulers",
+              "spark/scene-editor/lights-and-environment",
+              "spark/scene-editor/importing-unreal-scenes"
+            ]
+          },
+          {
+            "group": "Plan setups and cameras",
+            "icon": "layers",
+            "pages": [
+              "spark/setups-cameras/overview",
+              "spark/setups-cameras/setups",
+              "spark/setups-cameras/cameras",
+              "spark/setups-cameras/timeline-and-animation"
+            ]
+          },
+          {
+            "group": "Shoot takes (Spark iOS)",
+            "icon": "smartphone",
+            "pages": [
+              "spark/spark-ios/overview",
+              "spark/spark-ios/spark-ios-app",
+              "spark/spark-ios/setups-and-cameras-on-iphone",
+              "spark/spark-ios/live-camera-sharing",
+              "spark/spark-ios/composite-and-record",
+              "spark/export-jetset/shoot-with-jetset",
+              "spark/gallery/spark-desktop"
+            ]
+          },
+          {
+            "group": "Review takes (Gallery)",
+            "icon": "images",
+            "pages": [
+              "spark/gallery/overview",
+              "spark/gallery/gallery",
+              "spark/gallery/render-and-download",
+              "spark/gallery/lists-and-sharing"
+            ]
+          },
+          {
+            "group": "Edit takes (Editor)",
+            "icon": "clapperboard",
+            "pages": [
+              "spark/editing/overview",
+              "spark/editing/editor",
+              "spark/editing/audio-and-export"
+            ]
+          },
+          {
+            "group": "Reference",
+            "icon": "book-open",
+            "pages": [
+              "spark/reference/glossary",
+              "spark/reference/faq",
+              "spark/reference/specs-and-limits",
+              "spark/reference/keyboard-shortcuts",
+              "spark/troubleshooting/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Jetset",
+        "groups": [
+          {
+            "group": "FAQ",
+            "pages": [
+              "faq/faq"
+            ]
+          },
+          {
+            "group": "Equipment",
+            "pages": [
+              "equipment/stage-checklist",
+              "equipment/rigging-checklist",
+              "equipment/camera-checklist",
+              "equipment/iphone-hardware"
+            ]
+          },
+          {
+            "group": "Setup",
+            "pages": [
+              "setup/windows-network",
+              "setup/configuring-travel-router",
+              "setup/configuring-icloud",
+              "setup/create-project",
+              "setup/zoom-connection",
+              "setup/digital-slate"
+            ]
+          },
+          {
+            "group": "Blender",
+            "pages": [
+              "create-usd/blender/creating-with-megascans",
+              "create-usd/blender/scene-locators",
+              "create-usd/blender/object-locators",
+              "create-usd/blender/holdout-mattes",
+              "create-usd/blender/blender-export-usdz",
+              "create-usd/blender/recommended-video-formats"
+            ]
+          },
+          {
+            "group": "Unreal",
+            "pages": [
+              "create-usd/unreal/object-locators",
+              "create-usd/unreal/installing-lonet",
+              "create-usd/unreal/applying-ai-mattes-unreal"
+            ]
+          },
+          {
+            "group": "Editorial",
+            "pages": [
+              "editorial/avid/avid-export-otio"
+            ]
+          },
+          {
+            "group": "Autoshot",
+            "pages": [
+              "autoshot/autoshot-overview",
+              "autoshot/folder-setup-panel",
+              "autoshot/sync-panel",
+              "autoshot/take-selection-panel",
+              "autoshot/directory-structure",
+              "autoshot/paste-file-path-mac"
+            ]
+          },
+          {
+            "group": "Jetset Cine",
+            "pages": [
+              "jetset-cine/production-checklist",
+              "jetset-cine/focal-length-override",
+              "jetset-cine/reference-cine-tracking",
+              "jetset-cine/embedding-audio-timecode"
+            ]
+          },
+          {
+            "group": "Tracking and Compositing",
+            "pages": [
+              "compositing/tracking-markers",
+              "compositing/after-effects",
+              "compositing/nuke",
+              "compositing/multi-peel-syntheyes",
+              "compositing/syntheyes-unreal"
+            ]
+          },
+          {
+            "group": "Debugging",
+            "pages": [
+              "debugging/jetset-crash-tracing",
+              "debugging/exporting-takes-debugging",
+              "debugging/usd-usdz",
+              "debugging/unreal-console-log",
+              "debugging/blender-errors",
+              "debugging/autoshot-crashes"
             ]
           }
         ]
