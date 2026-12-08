@@ -527,6 +527,110 @@
     {
       "source": "/spark/scene-editor/timeline",
       "destination": "/spark/setups-cameras/timeline-and-animation"
+    },
+    {
+      "source": "/spark/introduction",
+      "destination": "/spark/get-started/how-spark-works"
+    },
+    {
+      "source": "/spark/quickstart",
+      "destination": "/spark/get-started/quickstart"
+    },
+    {
+      "source": "/spark/core-concepts",
+      "destination": "/spark/reference/glossary"
+    },
+    {
+      "source": "/spark/common-pitfalls",
+      "destination": "/spark/troubleshooting/troubleshooting"
+    },
+    {
+      "source": "/spark/compositing-and-recording",
+      "destination": "/spark/spark-ios/composite-and-record"
+    },
+    {
+      "source": "/spark/iphone-camera-controls",
+      "destination": "/spark/spark-ios/spark-ios-app"
+    },
+    {
+      "source": "/spark/spark-ios-setup",
+      "destination": "/spark/spark-ios/spark-ios-app"
+    },
+    {
+      "source": "/spark/live-camera-sharing",
+      "destination": "/spark/spark-ios/live-camera-sharing"
+    },
+    {
+      "source": "/spark/arranging-objects",
+      "destination": "/spark/scene-editor/objects"
+    },
+    {
+      "source": "/spark/importing-objects",
+      "destination": "/spark/scene-editor/objects"
+    },
+    {
+      "source": "/spark/importing-locations",
+      "destination": "/spark/scene-editor/locations"
+    },
+    {
+      "source": "/spark/importing-unreal-scenes",
+      "destination": "/spark/scene-editor/importing-unreal-scenes"
+    },
+    {
+      "source": "/spark/lights-and-environment",
+      "destination": "/spark/scene-editor/lights-and-environment"
+    },
+    {
+      "source": "/spark/scene-overview",
+      "destination": "/spark/scene-editor/scene-editor"
+    },
+    {
+      "source": "/spark/setups-and-cameras",
+      "destination": "/spark/setups-cameras/setups"
+    },
+    {
+      "source": "/spark/timeline",
+      "destination": "/spark/setups-cameras/timeline-and-animation"
+    },
+    {
+      "source": "/spark/productions",
+      "destination": "/spark/organizations-productions/productions"
+    },
+    {
+      "source": "/spark/organizations",
+      "destination": "/spark/organizations-productions/organizations"
+    },
+    {
+      "source": "/spark/writing-scripts",
+      "destination": "/spark/scripts/script-editor"
+    },
+    {
+      "source": "/spark/importing-scripts",
+      "destination": "/spark/scripts/scripts-and-script-scenes"
+    },
+    {
+      "source": "/spark/collaboration",
+      "destination": "/spark/scripts/versioning"
+    },
+    {
+      "source": "/spark/script-outline-and-3d-scene-list",
+      "destination": "/spark/scene-editor/3d-scenes"
+    },
+    {
+      "source": "/spark/exporting-to-jetset",
+      "destination": "/spark/export-jetset/shoot-with-jetset"
+    },
+    {
+      "source": "/spark/editing",
+      "destination": "/spark/editing/editor"
+    },
+    {
+      "source": "/spark/gallery",
+      "destination": "/spark/gallery/gallery"
+    },
+    {
+      "source": "/spark/spark-desktop",
+      "destination": "/spark/gallery/spark-desktop"
     }
   ]
 }
