@@ -6,19 +6,20 @@ description: 'Open a 3D scene on iPhone or iPad, move through it, then set the c
 The Spark iOS app turns an iPhone or iPad into a camera inside your 3D scenes. It opens the same scenes, setups and cameras as the web app.
 <img
   src="/images/spark/spark-ios/scene-overview.jpg"
-  alt="P5 stairwell open in the Spark iOS app. Box 1 is on the script button at the top left, 2 on the clapperboard at the top right, 3 on Joystick, AR and Off, 4 on the two dials and two joysticks, 5 on Base and Record, 6 on the playback bar and 7 on the bottom bar."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '360px' }}
+  alt="Motor Court in landscape with the Wide master camera selected in Setup B."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '720px' }}
 />
 
 <div className="key cols-3 left">
 
-1. Script
-2. Takes
-3. **Joystick**, **AR** and camera
-4. Dials and joysticks
-5. Setup picker and **Record**
-6. Playback
-7. Bottom bar
+1. Scene browser
+2. **Setup · Camera**
+3. **Takes**
+4. **Joystick**, **AR** and **Camera**
+5. Speed and movement
+6. Toolbar
+7. **Record**
+8. Playback bar
 
 </div>
 
@@ -38,29 +39,33 @@ The Spark iOS app turns an iPhone or iPad into a camera inside your 3D scenes. I
 
 ## What the app does
 
-You film takes inside a 3D scene. The app can also broadcast your camera to people in the browser. Tap the view to hide the controls and see the whole frame.
+Use the joysticks to frame a shot, or move your iPhone to move the camera. You can record takes and share your framing with someone in the browser.
 
-The bottom bar holds the rest:
+The toolbar runs down the right edge in landscape and across the bottom in portrait.
 
-| Button | Does |
+| Button | What it opens |
 |---|---|
-| Lightning | Broadcasts your camera. See [Live camera sharing](/spark/spark-ios/live-camera-sharing) |
-| Camera | Shows the lens, focus and T-stop controls |
-| List | Shows **Setups & Cameras** and **Script** |
-| Gear | Shows the view settings |
-| ? | Links to the Discord |
+| Lightning | [Live camera sharing](/spark/spark-ios/live-camera-sharing) |
+| Movie camera | Zoom, focus and T-stop |
+| Page | Script text |
+| Gear | View and recording settings |
 
 ## Open a 3D scene
 
-1. Tap your organization, then a production, then a script.
-2. Tap a scene heading. A blue cube shows how many 3D scenes it has.
-3. Tap **View in 3D**.
+Choose your organization and production. Open your script in the Spark iOS app. A blue cube shows how many 3D scenes belong to each heading.
 
 <img
-  src="/images/spark/spark-ios/open-script.png"
-  alt="The Rooftop Test script in the app with INT. STAIRWELL - DAWN open, the author's surname blurred, and a box on View in 3D on the P5 stairwell card, which reads 2 Shots."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '360px' }}
+  src="/images/spark/spark-ios/open-script.jpg"
+  alt="The temple heading has 18 scenes. The Motor Court card shows three shots and three takes."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '720px' }}
 />
+
+<div className="key cols-2 left">
+
+1. Tap a scene heading.
+2. Tap the card for the 3D scene you want to open.
+
+</div>
 
 The app counts a 3D scene's cameras as **Shots**. Each scene loads with its locations, setups and cameras from the web app.
 
@@ -70,20 +75,20 @@ The app takes about 5 million splats per scene. Above that, the scene won't load
 
 ## Browse a script
 
-- Tap the script button at the top left to read the script and open another 3D scene.
-- Tap the clapperboard for Takes. Lists you make in the Gallery don't show in the app.
+Tap the page icon in the toolbar to read the script in portrait or landscape. To switch scenes, tap the filmstrip at the top left.
+
+Tap the clapperboard to open **Takes**. Lists you make in the Gallery stay in the Gallery.
 
 ## Move through a scene
 
-Use the two joysticks to move and turn, or drag on the view to look around. Tap a dial to open its scale:
+Use the left joystick to move and the right one to turn. They work the same way in portrait and landscape.
 
-- **Speed**: how fast the joysticks move you, 3.0 m/s to begin with
-- **Height**: how far above the floor the camera sits, in meters
+Tap a dial above a joystick to open its scale.
 
 <img
-  src="/images/spark/spark-ios/dials.png"
-  alt="The Speed scale reading 3.0 m/s, in box 1, and the Height scale reading 0.3 m, in box 2."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '400px' }}
+  src="/images/spark/spark-ios/dials.jpg"
+  alt="The two scales show a speed of 3 meters per second and a camera height of 1.5 meters."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '720px' }}
 />
 
 <div className="key cols-2 left">
@@ -93,55 +98,75 @@ Use the two joysticks to move and turn, or drag on the view to look around. Tap 
 
 </div>
 
-Tap **AR** to fly by moving the iPhone itself. Raise **Speed** to cover a large scene from your chair.
+- **Speed** sets how fast you move and turn.
+- **Height** sets the camera’s distance above the floor in meters.
+
+Tap **AR** to move the camera by moving your iPhone.
+
+## Measure a distance
+
+Aim the center mark at an object and tap the mark. The distance from the camera appears in yellow, in meters.
+
+<img
+  src="/images/spark/spark-ios/measure.jpg"
+  alt="The yellow center mark reads 26.9 m at the entrance to Motor Court."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '302px' }}
+/>
+
+If the mark is missing, tap the gear and turn on **Center mark**.
 
 ## Camera settings
 
-Tap the camera in the bottom bar. Slide the ruler to set the selected control.
+Tap the movie camera in the toolbar. Pick a control, then slide the scale to change its value.
 
 <img
-  src="/images/spark/spark-ios/camera-strip.png"
-  alt="The camera controls. Box 1 is on ARRI ALEXA 35, 4.6K 16:9, 1920×1080, 24p, 2 on Zoom at 20mm, 3 on Focus and 4 on T-Stop at T2.8."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '400px' }}
+  src="/images/spark/spark-ios/camera-strip.jpg"
+  alt="The lens controls show a 20 mm lens, focus at infinity and T2.8."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '471px' }}
 />
 
 <div className="key cols-2 left">
 
-1. Camera
+1. Movie camera
 2. **Zoom**
 3. **Focus**
 4. **T-Stop**
 
 </div>
 
-Tap the camera's name to open **Camera & Capture**.
+Tap the gear and scroll to **Take Recording** to choose what Spark saves.
 
 <img
-  src="/images/spark/spark-ios/camera-capture.png"
-  alt="Camera & Capture. Box 1 is on App default, ticked, 2 on Simulated camera reading ARRI ALEXA 35, and 3 on Capture quality reading 1920×1080, 24p."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '360px' }}
+  src="/images/spark/spark-ios/camera-capture.jpg"
+  alt="Take Recording with both the framing and background video switches on."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '510px' }}
 />
 
-<div className="key left">
+<div className="key cols-2 left">
 
-1. **App default**
-2. **Simulated camera**
-3. **Capture quality**
+1. **Record cropped FOV**
+2. **Render background video**
 
 </div>
 
-- **Simulated camera** is the look you're matching.
-- **Capture quality** is what the iPhone records.
-
-Picking a camera overrides the default on this device only.
+- Turn on **Record cropped FOV** to match the cinema lens framing. Leave it off to keep the full sensor image for reframing later.
+- Turn on **Render background video** to save the 3D background without the performer.
 
 <AccordionGroup>
   <Accordion title="View settings">
-    | Setting | Does |
+    Tap the gear to change the view.
+
+    | Setting | What it changes |
     |---|---|
-    | **Center mark** | Marks the exact center of the frame. It's never recorded |
-    | **Fast splat preview** | Draws splats at lower quality for a faster, cooler preview. Recorded comps keep full quality |
-    | **Idle render skip** | Reuses the last 3D render while the camera is still, which runs cooler on a tripod. Turn it off if you see compositing glitches |
+    | **Center mark** | Shows the center of the frame for measuring distances |
+    | **Frame** | Choose **Fit** to see the whole frame or **Fill** to fill the view |
+    | **Surround** | Shows the scene outside the frame |
+    | **Preserve orientation** | Keeps the current orientation when you turn the iPhone |
+    | **Render distance** | Sets how far you can see, from 1 to 10 km. The default is 10 km |
+    | **Fast splat preview** | Reduces detail in the live view to keep the preview running smoothly |
+    | **Splat lighting detail** | Sets the lighting detail from 0 to 3 when the splat includes lighting data |
+    | **Live view** and **Take rendering** | Choose **Proxy** or **Render** separately for USD assets. Live view defaults to **Proxy** |
+    | **Focus in meters** | Shows focus distance in meters |
   </Accordion>
 </AccordionGroup>
 
