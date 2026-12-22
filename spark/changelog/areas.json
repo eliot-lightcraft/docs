@@ -77,6 +77,12 @@
     "section": "Build 3D scenes",
     "path": "/spark/scene-editor/parts-of-an-object"
   },
+  "audio-locators-and-rulers": {
+    "name": "Audio, locators and rulers",
+    "icon": "box",
+    "section": "Build 3D scenes",
+    "path": "/spark/scene-editor/audio-locators-and-rulers"
+  },
   "camera-setups": {
     "name": "Camera setups",
     "icon": "layers",
@@ -94,6 +100,12 @@
     "icon": "layers",
     "section": "Plan setups and cameras",
     "path": "/spark/setups-cameras/timeline-and-animation"
+  },
+  "spark-ios-app": {
+    "name": "Spark iOS app",
+    "icon": "mobile-screen",
+    "section": "Shoot takes",
+    "path": "/spark/spark-ios/spark-ios-app"
   },
   "browse-and-play-takes": {
     "name": "Browse and play takes",

@@ -36,6 +36,8 @@ Click play or press **Space**. The playhead runs across the ruler, and animated 
 
 ## Animate with keyframes
 
+Spark flags keys that won't play as expected. A camera tracking a target ignores rotation keys, for example.
+
 A keyframe locks the position and rotation of a camera or an object at one frame.
 
 <Steps titleSize="h3">
@@ -74,14 +76,14 @@ The keyframe button reads **Place Keyframe**, or **Delete Keyframe** when the pl
 
 ## Add a pre-animated USD clip
 
-A USD file with its own animation brings it in as a clip. When you upload it, **Object Settings** shows the animation's length.
+A USD object can include several animations and poses.
 
 <Steps titleSize="h3">
   <Step title="Add the object">
     Add it to the setup like any object. See [Add an object](/spark/scene-editor/objects#add-an-object).
   </Step>
   <Step title="Add the clip">
-    Expand the object's row in the Outliner. Move the playhead to where the clip starts, then click **+** on the **Animation** row.
+    Move the playhead to the start of the new clip. Expand the object in the Outliner and click **+** next to the animation.
 
     <img
       src="/images/spark/setups-cameras/animation-node.png"
@@ -98,11 +100,17 @@ A USD file with its own animation brings it in as a clip. When you upload it, **
   </Step>
 </Steps>
 
-The clip shows on the object's Timeline row. Its properties gain **Animation**, with **Remove Animation**.
+The clip appears on the object's Timeline row.
+
+To remove it from this setup only, choose **Animation** > **Remove Animation** in the object's properties.
 
 ## Move a clip
 
-Drag a clip along its row to start it at another time. Dragging an end moves the whole clip, so clips can't be trimmed here. To trim a sound, see [Add audio](/spark/scene-editor/audio-locators-and-rulers#add-audio).
+- **Move** a clip by dragging it along its row.
+- **Paste** into a gap long enough for the clip.
+- Drag either end of an animation **inward to trim** or **outward to repeat**.
+
+To trim a sound, see [Add audio](/spark/scene-editor/audio-locators-and-rulers#add-audio).
 
 <img
   src="/images/spark/setups-cameras/clip-moved.png"
