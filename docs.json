@@ -45,6 +45,10 @@
                 "hidden": true,
                 "pages": [
                   {
+                    "group": "2026-12-10",
+                    "pages": ["spark/changelog/updates/2026-12-10/iphone-redesign"]
+                  },
+                  {
                     "group": "2026-11-03",
                     "pages": [
                       "spark/changelog/updates/2026-11-03/overview",

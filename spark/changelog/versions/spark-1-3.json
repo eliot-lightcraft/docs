@@ -1,0 +1,195 @@
+{
+  "version": "Spark 1.3",
+  "dates": "Nov 24 – Dec 11, 2026",
+  "feature": {
+    "type": "change",
+    "day": "2026-12-10",
+    "title": "A new layout for shooting on iPhone",
+    "text": "In landscape, Setup · Camera is at the top of the screen. Tap it to switch cameras. Record is at the bottom right.",
+    "img": "/images/spark/whats-new/iphone-redesign.jpg",
+    "alt": "Motor Court on iPhone with Setup B and the Wide master camera selected.",
+    "path": "/spark/changelog/updates/2026-12-10/iphone-redesign",
+    "areas": [
+      "spark-ios-app"
+    ]
+  },
+  "cards": [
+    {
+      "type": "new",
+      "day": "2026-12-11",
+      "title": "Favorite takes in the Gallery",
+      "path": "/spark/gallery/gallery#all-takes-and-lists",
+      "areas": [
+        "browse-and-play-takes"
+      ],
+      "text": "Click the star on a take or CG Take to mark it as a favorite. Filter the Gallery to show only favorites.",
+      "img": "/images/spark/whats-new/favorite-takes.jpg",
+      "alt": "The Favorite star on a take in the Gallery.",
+      "row": "Star takes and CG Takes in the Gallery"
+    },
+    {
+      "type": "new",
+      "day": "2026-12-11",
+      "title": "Animations and poses",
+      "path": "/spark/setups-cameras/timeline-and-animation#add-a-pre-animated-usd-clip",
+      "areas": [
+        "timeline-and-animation"
+      ],
+      "text": "A USD object can include several animations and poses. Expand the object in the Outliner to choose one.",
+      "img": "/images/spark/whats-new/animations-and-poses.jpg",
+      "alt": "Two animated characters face each other with their hands raised in a living room.",
+      "row": "Use several animations and poses from one USD object"
+    },
+    {
+      "type": "new",
+      "day": "2026-12-11",
+      "title": "Follow with a delay",
+      "path": "/spark/setups-cameras/cameras#parent-to-an-object-or-part",
+      "areas": [
+        "objects",
+        "cameras"
+      ],
+      "text": "A camera or object can follow its parent a few frames behind. Set the number of frames in Delay.",
+      "img": "/images/spark/whats-new/parent-delay.jpg",
+      "alt": "A camera follows a car. Delay appears below Parent in Camera Properties.",
+      "row": "Set a follow delay for cameras and objects"
+    }
+  ],
+  "changes": [
+    {
+      "type": "change",
+      "day": "2026-12-11",
+      "title": "Sign up for Spark without an invitation",
+      "path": null,
+      "areas": [
+        "install-and-sign-in"
+      ]
+    },
+    {
+      "type": "new",
+      "day": "2026-12-11",
+      "title": "Sony a7S III camera preset",
+      "path": null,
+      "areas": [
+        "cameras"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-12-11",
+      "title": "The Sony ZV-E1 preset uses the 16:9 video area",
+      "path": null,
+      "areas": [
+        "cameras"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-12-11",
+      "title": "Spark warns you when a key won't play as expected",
+      "path": null,
+      "areas": [
+        "timeline-and-animation"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-12-11",
+      "title": "Trim or repeat an animation by dragging either end of its clip",
+      "path": null,
+      "areas": [
+        "timeline-and-animation"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-12-11",
+      "title": "Remove Animation removes the clip from the selected setup only",
+      "path": null,
+      "areas": [
+        "timeline-and-animation"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-12-11",
+      "title": "Cameras above the Cull Y cut stay visible in Top-Down View",
+      "path": null,
+      "areas": [
+        "move-around-a-scene"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-12-11",
+      "title": "Camera handles stay visible as you drag in Top-Down View",
+      "path": null,
+      "areas": [
+        "move-around-a-scene"
+      ]
+    },
+    {
+      "type": "change",
+      "day": "2026-12-11",
+      "title": "Scenes open read-only if the scene engine can't start",
+      "path": null,
+      "areas": [
+        "scene-editor"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-12-11",
+      "title": "Spark prevents overlapping audio clips on the same track",
+      "path": null,
+      "areas": [
+        "audio-locators-and-rulers"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-12-11",
+      "title": "Shot previews rendered from the Gallery include audio",
+      "path": null,
+      "areas": [
+        "browse-and-play-takes"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-12-11",
+      "title": "You can't paste an animation clip over another clip",
+      "path": null,
+      "areas": [
+        "timeline-and-animation"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-24",
+      "title": "After a cut, the second half keeps the clip's name, framing and level",
+      "path": null,
+      "areas": [
+        "build-an-edit"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-24",
+      "title": "New lanes get the next unused name",
+      "path": null,
+      "areas": [
+        "build-an-edit"
+      ]
+    },
+    {
+      "type": "fix",
+      "day": "2026-11-24",
+      "title": "The Editor warns you about overlapping clips and locked lanes",
+      "path": null,
+      "areas": [
+        "build-an-edit"
+      ]
+    }
+  ]
+}

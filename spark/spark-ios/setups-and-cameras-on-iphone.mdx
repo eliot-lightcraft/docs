@@ -15,84 +15,76 @@ The app shows every setup and camera from the web app. A camera you add on the i
 
 ## Jump to a setup or camera
 
-<Steps titleSize="h3">
-  <Step title="Open Setups & Cameras">
-    Tap the list button in the bottom bar, then **2 Setups**. The number is how many setups the 3D scene has.
+Open **Setups & Cameras** to switch views. A checkmark shows which camera you’re using.
 
-    <img
-      src="/images/spark/spark-ios/setups-panel.png"
-      alt="Setups & Cameras. Box 1 is on Setup B, orange with a tick, 2 on the Camera 2 chip, 3 on 2 Setups and 4 on the list button."
-      style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '400px' }}
-    />
+<img
+  src="/images/spark/spark-ios/setups-panel.jpg"
+  alt="Setup A with a checkmark beside Shot 01 kitchen push."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '441px' }}
+/>
 
-    <div className="key cols-2 left">
+<div className="key cols-2 left">
 
-    1. Setup
-    2. Camera
-    3. **2 Setups**
-    4. List button
+1. Tap **Setup · Camera** in the top bar.
+2. Tap a setup or a camera in the list.
 
-    </div>
-  </Step>
-  <Step title="Tap a setup">
-    The setup turns orange with a tick. You stand in its arrangement without jumping to a camera.
-  </Step>
-
-  <Step title="Tap a camera">
-    The view jumps to that camera and its chip turns blue. The picker beside **Record** shows the setup and camera, such as **B 2**. Slide the row sideways to see the rest.
-  </Step>
-</Steps>
+</div>
 
 ## Add a stationary camera
 
-Tap the blue **+** at the far right of the row. Spark adds a camera at your position, in the setup you're in, and selects it. Use one to mark a spot in a large scene and jump back later.
+Move to the view you want to keep. Open **Setup · Camera** in the current setup.
 
 <img
-  src="/images/spark/spark-ios/add-stationary.png"
-  alt="The Setups & Cameras row slid to its end, with a box on the blue plus chip at the far right."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '400px' }}
+  src="/images/spark/spark-ios/add-stationary.jpg"
+  alt="The blue Add Stationary Camera Here button below the camera list."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '500px' }}
 />
+
+<div className="key left">
+
+1. Tap **Add Stationary Camera Here**.
+
+</div>
+
+Spark selects the new camera. You can return to this spot by choosing it from the list.
 
 ## Ride a moving camera
 
-Tap a camera with a keyframed path, then tap play. The view rides the path you set in the web app, and you keep handheld control of the framing.
+Choose a camera with speed lines beside its icon. You can adjust your framing as the camera follows its path.
 
 <img
   src="/images/spark/spark-ios/ride-camera.jpg"
-  alt="Camera 2 playing at 1.254 seconds. Box 1 is on the picker reading B 2, 2 on the playback bar and 3 on the blue Camera 2 chip."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '360px' }}
+  alt="The Kitchen camera is four seconds into a seven-second move."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '720px' }}
 />
 
-<div className="key cols-3 left">
+<div className="key left">
 
-1. Picker
-2. Playback
-3. Camera
+1. Choose the camera under **Setup · Camera**.
+2. Tap play to follow the path.
+3. Drag the round handle to jump to a different point in the move.
 
 </div>
 
 ## Camera motion types
 
-Each camera's icon shows how it moves. You set paths and parents in the [web app](/spark/setups-cameras/cameras).
-
 <img
-  src="/images/spark/spark-ios/motion-types.png"
-  alt="Two Camera 2 chips. Box 1 is on the one with speed lines on its icon, and 2 on the one with a plain icon."
-  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '400px' }}
+  src="/images/spark/spark-ios/motion-types.jpg"
+  alt="The reverse angle has a plain camera icon. Camera 4 has speed lines."
+  style={{ borderRadius: '0.5rem', width: '100%', maxWidth: '470px' }}
 />
 
 <div className="key cols-2 left">
 
-1. **Path**
-2. **Stationary**
+1. Stationary camera
+2. Camera with a path
 
 </div>
 
-| Type | Camera |
-|---|---|
-| **Stationary** | Plain icon. Holds one position |
-| **Path** | Speed lines on the icon. Follows keyframes |
-| **Parented** | Icon tethered to an object. Rides an object or a part of one, or tracks a target |
+- A stationary camera holds one position.
+- A camera with a path follows its keyframes.
+
+A parented camera can ride an object or track a target. Set paths and parents in the [web app](/spark/setups-cameras/cameras).
 
 <iframe
   className="w-full aspect-video rounded-xl"
